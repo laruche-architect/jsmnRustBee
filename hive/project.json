@@ -4,7 +4,6 @@
  "repo": "laruche-architect/jsmnRustBee",
  "branch": "hive",
  "published": "main",
- "paused": true,
  "tasks": "hive/tasks.jsonl",
  "check": "sh bee/check.sh {unit}",
  "protected": [
