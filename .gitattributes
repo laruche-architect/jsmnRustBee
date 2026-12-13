@@ -1,0 +1,3 @@
+# Every file keeps its bytes: LF on every machine, and the reference exactly as inih publishes it.
+* text=auto eol=lf
+reference/** -text
