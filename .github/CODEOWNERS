@@ -1,0 +1,2 @@
+# The pin of the hive is the project's trust boundary: a change of it is its maintainer's to read.
+/.github/workflows/hive.yml @laruche-architect

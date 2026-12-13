@@ -1,0 +1,48 @@
+{
+  "image": "rust",
+  "reference": ["reference", "harness/c", "bee/reference"],
+  "skeleton": ["port/src/lib.rs", "harness/rust", "bee/reference/build-unit"],
+  "units": {
+    "primitive": {
+      "files": ["port/src/primitive.rs"],
+      "blank": ["port/blank.rs"],
+      "cases": 3000,
+      "case_bytes": 256,
+      "answer_bytes": 128,
+      "refuses": false
+    },
+    "string": {
+      "files": ["port/src/string.rs"],
+      "blank": ["port/blank.rs"],
+      "cases": 3000,
+      "case_bytes": 256,
+      "answer_bytes": 128,
+      "refuses": false
+    },
+    "parse": {
+      "files": ["port/src/parse.rs"],
+      "blank": ["port/blank.rs"],
+      "cases": 3000,
+      "case_bytes": 512,
+      "answer_bytes": 1024,
+      "refuses": false
+    },
+    "resume": {
+      "files": ["port/src/resume.rs"],
+      "blank": ["port/blank.rs"],
+      "cases": 4000,
+      "case_bytes": 512,
+      "answer_bytes": 1024,
+      "refuses": false
+    }
+  },
+  "variants": 2,
+  "runs": 2,
+  "build_seconds": 60,
+  "run_seconds": 10,
+  "reference_seconds": 120,
+  "memory_mb": 512,
+  "build_processes": 64,
+  "output_mb": 16,
+  "unit_bytes": 65536
+}
